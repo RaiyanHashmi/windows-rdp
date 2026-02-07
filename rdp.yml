@@ -22,7 +22,7 @@ jobs:
 
     - name: Authenticate Ngrok
       run: |
-        .\ngrok.exe config add-authtoken cr_39LE08NOVTB9tueIhjWj75o1TWK
+        .\ngrok.exe config add-authtoken NGROK_TOKEN
 
     - name: Start Ngrok RDP Tunnel
       run: |
